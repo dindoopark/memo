@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>본체 부품을 합치면 중고 시세는 약 95만~130만 원입니다.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/* html-report design system
+   Tokens follow the look of careerhackeralex.com (paper background, Geist + Pretendard,
+   olive accent, lime highlighter, mono labels). Style only — no names, logos or brand assets. */
+:root{
+  --bg:#f4f3ee; --surface-1:#ecebe3; --surface-2:#e6e4da; --surface-3:#dedcd0;
+  --border-1:#e0ded3; --border-2:#cfccbe; --border-3:#b8b4a4;
+  --fg:#1a1a17; --fg-1:#14140f; --fg-2:#2a2a24; --fg-3:#44443c; --fg-4:#5c5c52;
+  --fg-5:#616157; --fg-6:#66665a; --fg-7:#9c9c90; --fg-8:#b4b4a6;
+  --accent:#556300; --accent-hover:#3f4a00; --accent-bg:#55630014; --accent-border:#5563004d;
+  --mark:#d4f527;
+  --ok:#3f7d5a; --warn:#9a6b00; --err:#b00d26; --info:#2148b8;
+  --paper-fiber:#1a1a170b;
+  --font-sans:"Geist","Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+  --font-mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Pretendard Variable",Pretendard,"Malgun Gothic",monospace;
+  --r-sm:8px; --r-md:12px; --r-lg:16px; --r-xl:20px; --r-2xl:24px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background-color:var(--bg);
+  background-image:repeating-linear-gradient(115deg,var(--paper-fiber) 0 1px,transparent 1px 7px);
+  color:var(--fg);font-family:var(--font-sans);font-size:15px;line-height:1.65;letter-spacing:-.011em;
+  -webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--fg-1);text-decoration:underline;text-decoration-color:var(--border-3);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--fg-1)}
+img,svg{max-width:100%;height:auto}
+
+/* ---------- shell ---------- */
+.topbar{position:sticky;top:0;z-index:10;background:rgba(244,243,238,.9);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--border-1)}
+.topbar-in{max-width:1280px;margin:0 auto;padding:0 48px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:-.02em;color:var(--fg-1);text-decoration:none;white-space:nowrap}
+.brand-mark{width:22px;height:22px;border-radius:7px;background:var(--fg-1);position:relative;flex:none}
+.brand-mark::after{content:"";position:absolute;right:4px;bottom:4px;width:6px;height:6px;border-radius:50%;background:var(--mark)}
+.top-right{display:flex;align-items:center;gap:16px;min-width:0}
+.top-meta{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;color:var(--fg-6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.frame{max-width:1280px;margin:0 auto;background:var(--bg);border-left:1px solid var(--border-1);border-right:1px solid var(--border-1);min-height:calc(100vh - 64px)}
+.report{max-width:1184px;margin:0 auto;padding:0 48px 24px}
+.tabs{display:flex;border-bottom:1px solid var(--border-1);overflow-x:auto;scrollbar-width:none;padding-top:48px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{padding:12px 4px;margin-right:28px;font-size:14px;color:var(--fg-6);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;margin-bottom:-1px}
+.tabs a:hover{color:var(--fg-1)}
+.tabs a:first-child{color:var(--fg-1);border-bottom-color:var(--fg-1)}
+.foot{max-width:1184px;margin:0 auto;padding:28px 48px 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  border-top:1px solid var(--border-1);font-family:var(--font-mono);font-size:10.5px;letter-spacing:.12em;color:var(--fg-7)}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 56px}
+.eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.2em;color:var(--fg-6);text-transform:uppercase;margin:0 0 18px}
+.eyebrow .line{width:44px;height:1px;background:var(--border-2);flex:none}
+.hero h1{font-size:54px;font-weight:600;letter-spacing:-.032em;line-height:1.1;color:var(--fg-1);margin:0 0 22px;max-width:960px}
+.lead{font-size:17px;line-height:1.6;color:var(--fg-5);max-width:680px;margin:0}
+.meta{margin:22px 0 0;font-family:var(--font-mono);font-size:11px;letter-spacing:.15em;color:var(--fg-6);display:flex;flex-wrap:wrap;row-gap:4px}
+.meta span+span::before{content:"·";margin:0 10px;color:var(--fg-8)}
+.hl{color:var(--accent)}
+mark{background:linear-gradient(transparent 58%,var(--mark) 58%);color:inherit;padding:0 2px}
+
+/* ---------- section ---------- */
+.sec{padding:52px 0;border-top:1px solid var(--border-1)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.kicker{font-size:13px;letter-spacing:.15em;color:var(--fg-6);margin:0 0 8px}
+.kicker b{color:var(--accent);font-weight:400}
+.sec-head h2{font-size:28px;font-weight:400;letter-spacing:-.02em;line-height:1.25;color:var(--fg-2);margin:0}
+.sec-no{font-family:var(--font-mono);font-size:11px;letter-spacing:.15em;color:var(--fg-6);flex:none;padding-bottom:6px}
+.sec p,.sec li{color:var(--fg-3)}
+.sec>p,.prose{max-width:768px}
+.sec h3{font-size:18px;font-weight:600;letter-spacing:-.015em;color:var(--fg-1);margin:28px 0 8px}
+.sec h3:first-child{margin-top:0}
+.stack>*+*{margin-top:20px}
+.muted{color:var(--fg-6)}
+.small{font-size:13px}
+
+/* TL;DR */
+.tldr{list-style:none;counter-reset:t;margin:0;padding:8px 0;border:1px solid var(--border-1);border-radius:var(--r-2xl);background:rgba(255,255,255,.28)}
+.tldr li{counter-increment:t;display:flex;gap:18px;padding:14px 24px;font-size:16px;line-height:1.55;color:var(--fg-2)}
+.tldr li+li{border-top:1px solid var(--border-1)}
+.tldr li::before{content:counter(t,decimal-leading-zero);font-family:var(--font-mono);font-size:11px;letter-spacing:.15em;color:var(--accent);padding-top:5px;flex:none}
+
+/* stat cards */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{background:var(--surface-1);border-radius:var(--r-lg);padding:30px 20px 22px;text-align:center}
+.stat .num{font-size:46px;font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--fg-1)}
+.stat .num small{font-size:.45em;font-weight:500;letter-spacing:-.01em;margin-left:2px}
+.stat .desc{margin:14px 0 0;font-size:13px;line-height:1.5;color:var(--fg-5)}
+.stat .src{margin:10px 0 0;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.12em;color:var(--fg-7)}
+
+/* link / item cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--surface-1);border:1px solid var(--border-1);border-radius:var(--r-2xl);padding:22px 24px;display:flex;flex-direction:column;gap:6px;min-height:168px;color:inherit;text-decoration:none;transition:border-color .15s,transform .3s var(--ease)}
+a.card:hover{border-color:var(--border-3);transform:translateY(-2px)}
+.card-top{display:flex;justify-content:space-between;gap:12px;font-family:var(--font-mono);font-size:11px;letter-spacing:.15em;color:var(--fg-6);margin-bottom:auto;padding-bottom:26px}
+.card-top .arrow{font-family:var(--font-sans);letter-spacing:0;color:var(--fg-3)}
+.card .tag{font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;color:var(--fg-6);text-transform:uppercase}
+.card h3{font-size:20px;font-weight:500;letter-spacing:-.015em;line-height:1.3;margin:2px 0 0;color:var(--fg-1)}
+.card p{font-size:13px;line-height:1.5;color:var(--fg-6);margin:0}
+
+/* feature cards */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.feature{background:var(--surface-1);border-radius:var(--r-lg);padding:22px 18px;text-align:center}
+.feature svg{width:20px;height:20px;stroke:var(--fg-3);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.feature h4{font-size:16px;font-weight:600;letter-spacing:-.015em;margin:10px 0 2px;color:var(--fg-1)}
+.feature .sub{font-size:12px;color:var(--accent);margin:0 0 8px}
+.feature p{font-size:12.5px;line-height:1.55;color:var(--fg-5);margin:0}
+
+/* slide panel: one big message */
+.slide{border:1px solid var(--border-1);border-radius:var(--r-2xl);padding:56px 40px 22px;text-align:center;background:rgba(255,255,255,.22)}
+.slide .rule{width:36px;height:2px;background:var(--accent);margin:0 auto 14px}
+.slide .s-kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.3em;color:var(--fg-6);margin:0 0 14px}
+.slide .statement{font-size:30px;font-weight:600;letter-spacing:-.03em;line-height:1.3;color:var(--fg-1);margin:0 auto;max-width:760px}
+.slide .s-sub{font-size:15px;color:var(--fg-5);margin:14px auto 0;max-width:640px}
+.slide .s-foot{display:flex;justify-content:space-between;margin-top:56px;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.15em;color:var(--fg-7);text-transform:uppercase}
+
+/* quote */
+.quote{text-align:center;padding:36px 24px;margin:0}
+.quote::before{content:"\201C";display:block;font-size:76px;font-weight:800;line-height:.55;color:var(--accent);margin-bottom:22px}
+.quote p{font-size:24px;font-weight:600;letter-spacing:-.025em;line-height:1.4;color:var(--fg-2);margin:0 auto;max-width:720px}
+.quote cite{display:block;margin-top:18px;font-style:normal;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.2em;color:var(--fg-6)}
+
+/* callouts */
+.note{border-radius:var(--r-lg);padding:18px 20px;background:var(--accent-bg);border:1px solid var(--accent-border);margin:20px 0;max-width:860px}
+.note .label{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin:0 0 6px}
+.note p{margin:0;color:var(--fg-2)}
+.note p+p{margin-top:6px}
+.note.warn{background:#9a6b0012;border-color:#9a6b004d}.note.warn .label{color:var(--warn)}
+.note.err{background:#b00d260f;border-color:#b00d2640}.note.err .label{color:var(--err)}
+.note.info{background:#2148b80f;border-color:#2148b840}.note.info .label{color:var(--info)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--border-1);border-radius:var(--r-lg);background:rgba(255,255,255,.3)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-family:var(--font-mono);font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-6);text-align:left;padding:12px 16px;background:var(--surface-1);border-bottom:1px solid var(--border-2);white-space:nowrap}
+td{padding:12px 16px;border-bottom:1px solid var(--border-1);color:var(--fg-2);vertical-align:top}
+tbody tr:nth-child(even) td{background:rgba(236,235,227,.45)}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.key{font-weight:600;color:var(--fg-1);white-space:nowrap}
+
+/* flow */
+.flow{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:30px}
+.step{position:relative;background:var(--surface-1);border:1px solid var(--border-1);border-radius:var(--r-lg);padding:18px 18px 20px}
+.step:not(:last-child)::after{content:"\2192";position:absolute;right:-23px;top:50%;transform:translateY(-50%);color:var(--fg-7);font-size:16px}
+.step .n{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.16em;color:var(--accent)}
+.step h4{font-size:15px;font-weight:600;letter-spacing:-.01em;margin:6px 0 4px;color:var(--fg-1)}
+.step p{font-size:13px;line-height:1.55;color:var(--fg-5);margin:0}
+.step.on{background:var(--fg-1);border-color:var(--fg-1)}
+.step.on h4{color:var(--bg)}.step.on p{color:#c9c8bd}.step.on .n{color:var(--mark)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid var(--border-2)}
+.timeline li{position:relative;padding:0 0 22px 8px}
+.timeline li::before{content:"";position:absolute;left:-27px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--fg-7)}
+.timeline li.on::before{background:var(--accent);border-color:var(--accent)}
+.timeline time{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.15em;color:var(--fg-6)}
+.timeline b{display:block;font-size:15px;font-weight:600;color:var(--fg-1);margin:2px 0}
+.timeline span{font-size:13.5px;color:var(--fg-5)}
+
+/* compare */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.compare>div{border-radius:var(--r-xl);padding:22px 24px;border:1px solid var(--border-1);background:var(--surface-1)}
+.compare .after{background:rgba(255,255,255,.55);border-color:var(--accent-border)}
+.compare .lbl{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.18em;color:var(--fg-6);text-transform:uppercase;margin:0 0 10px}
+.compare .after .lbl{color:var(--accent)}
+.compare ul{margin:0;padding-left:18px}
+.compare li{font-size:14px;margin:4px 0}
+
+/* checklist */
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:8px;max-width:860px}
+.checks li{position:relative;padding:13px 16px 13px 44px;background:var(--surface-1);border-radius:var(--r-md);font-size:14.5px;color:var(--fg-2)}
+.checks li::before{content:"";position:absolute;left:16px;top:16px;width:16px;height:16px;border:1.5px solid var(--fg-7);border-radius:5px;box-sizing:border-box}
+.checks li.done::before{content:"\2713";background:var(--accent);border-color:var(--accent);color:#fff;font-size:11px;line-height:13px;text-align:center}
+.checks li.ask::before{content:"?";border-color:var(--warn);color:var(--warn);font-family:var(--font-mono);font-size:11px;line-height:13px;text-align:center}
+.checks small{display:block;color:var(--fg-6);font-size:12.5px;margin-top:2px}
+
+/* pills */
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border-2);border-radius:9999px;padding:7px 15px;font-size:13px;font-weight:500;color:var(--fg-2);text-decoration:none;background:transparent;white-space:nowrap}
+.pill.dark{background:var(--fg-1);border-color:var(--fg-1);color:var(--bg)}
+.pill.lime{background:var(--mark);border-color:var(--mark);color:var(--fg-1)}
+
+/* code */
+code{font-family:var(--font-mono);font-size:.88em;background:var(--surface-2);padding:1px 6px;border-radius:6px;color:var(--fg-2)}
+pre{background:var(--surface-2);border-radius:var(--r-md);padding:16px 18px;overflow-x:auto;font-family:var(--font-mono);font-size:13px;line-height:1.6;color:var(--fg-2);margin:16px 0;max-width:900px}
+pre code{background:none;padding:0;font-size:inherit}
+
+/* sources */
+.sources{list-style:none;counter-reset:s;padding:0;margin:0;font-size:13.5px;max-width:900px}
+.sources li{counter-increment:s;display:flex;gap:10px;padding:6px 0;color:var(--fg-3)}
+.sources li::before{content:"[" counter(s) "]";font-family:var(--font-mono);font-size:11px;color:var(--fg-7);padding-top:3px;flex:none;min-width:26px}
+
+/* diagram (inline svg) */
+.figure{border:1px solid var(--border-1);border-radius:var(--r-xl);padding:24px;background:rgba(255,255,255,.25);margin:0}
+.figure figcaption{margin-top:12px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.15em;color:var(--fg-6)}
+.figure svg{display:block;margin:0 auto}
+.figure svg text{font-family:var(--font-sans);font-size:13px;fill:var(--fg-2)}
+
+/* dark band (use at most once) */
+.band{background:#111;color:#fafafa;border-radius:var(--r-2xl);padding:36px 40px;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--mark)}
+.band .label{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.2em;color:var(--mark);margin:0 0 10px}
+.band p{color:#d9d9d4;margin:0}
+.band strong{color:#fff;font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.4;display:block;margin-bottom:8px}
+
+/* grid helpers */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+/* motion */
+@keyframes rise{from{opacity:0;transform:translateY(10px);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+.hero,.sec{animation:rise .55s var(--ease) both}
+.sec:nth-of-type(2){animation-delay:.05s}.sec:nth-of-type(3){animation-delay:.1s}.sec:nth-of-type(n+4){animation-delay:.15s}
+@media (prefers-reduced-motion:reduce){.hero,.sec{animation:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:860px){
+  .flow{grid-auto-flow:row;grid-auto-columns:auto;gap:26px}
+  .step:not(:last-child)::after{content:"\2193";right:auto;left:50%;top:auto;bottom:-23px;transform:translateX(-50%)}
+  .grid3{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .topbar-in{padding:0 16px;height:56px}
+  .top-right .pill{display:none}
+  .frame{border:0}
+  .report{padding:0 16px 16px}
+  .foot{padding:24px 16px 32px}
+  .tabs{padding-top:24px}
+  .hero{padding:40px 0 40px}
+  .hero h1{font-size:34px;letter-spacing:-.028em}
+  .lead{font-size:16px}
+  .sec{padding:40px 0}
+  .sec-head h2{font-size:22px}
+  .tldr li{padding:12px 16px;gap:12px;font-size:15px}
+  .compare,.grid2,.grid3{grid-template-columns:1fr}
+  .slide{padding:36px 20px 18px}
+  .slide .statement{font-size:22px}
+  .quote p{font-size:19px}
+  .band{padding:28px 22px}
+  .stat .num{font-size:38px}
+}
+
+/* print (A4) */
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff;font-size:12.5px}
+  .topbar,.tabs{display:none}
+  .frame{border:0;background:#fff;min-height:0}
+  .report,.foot{padding-left:0;padding-right:0}
+  .hero,.sec{animation:none}
+  .hero{padding:8px 0 24px}
+  .hero h1{font-size:34px}
+  .sec{padding:24px 0}
+  .card,.stat,.step,.feature,.note,.compare>div,.slide,.figure,.band,tr{break-inside:avoid}
+  a{text-decoration:none}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in"><a class="brand" href="#top"><span class="brand-mark"></span>Claude 보고서</a><div class="top-right"><span class="top-meta">00_claudecode · 2026-12-17 10:44</span><a class="pill dark" href="#top">맨 위로</a></div></div></header>
+<div class="frame"><main class="report" id="top">
+<nav class="tabs"><a href="#s-key">핵심</a><a href="#s-table">부품별</a><a href="#s-check">확인</a><a href="#s-src">출처</a></nav>
+<header class="hero">
+  <p class="eyebrow"><span>01</span><span class="line"></span><span>시세 · 데스크톱 판매</span></p>
+  <h1>본체 부품을 합치면 중고 시세는 <span class="hl">약 95만~130만 원</span>입니다.</h1>
+  <p class="lead">모니터를 뺀 본체를 지인에게 통째로 팔 때의 참고값입니다. 국내 중고나라·번개장터·다나와의 매물 호가가 기준이라 실거래가는 조금 더 낮을 수 있습니다.</p>
+  <p class="meta"><span>2026-12-17</span><span>웹 검색 7건</span><span>호가 기준</span></p>
+</header>
+
+<section class="sec" id="s-key" data-nav="핵심">
+  <div class="sec-head"><div><p class="kicker">요약 · <b>4줄</b></p><h2>핵심만 먼저</h2></div><span class="sec-no">01</span></div>
+  <ol class="tldr">
+    <li>가장 비싼 부품은 RTX 3080 10GB(40만~50만 원)입니다.</li>
+    <li>2026년 메모리·SSD 값이 올라 RAM 32GB와 SSD 1TB도 각각 20만 원 안팎입니다.</li>
+    <li>부품별 시세를 합치면 95만~130만 원이고, 케이스와 쿨러는 빠져 있습니다.</li>
+    <li>지인 거래라면 <mark>100만~110만 원</mark> 정도가 무난해 보입니다(추정).</li>
+  </ol>
+</section>
+
+<section class="sec" id="s-table" data-nav="부품별">
+  <div class="sec-head"><div><p class="kicker">부품별 · 7개</p><h2>부품별 중고 시세</h2></div><span class="sec-no">02</span></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>부품</th><th>모델</th><th class="num">중고 시세</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td class="key">그래픽카드</td><td>GALAX RTX 3080 10GB</td><td class="num">40만~50만</td><td>갤럭시 3080 10GB 매물 40만~51만</td></tr>
+      <tr><td class="key">CPU</td><td>라이젠7 5700X</td><td class="num">14만~19만</td><td>중고나라 평균 약 19만, 당근 14만</td></tr>
+      <tr><td class="key">RAM</td><td>DDR4-3200 16GB×2</td><td class="num">18만~26만</td><td>16GB 1개 9만~13만 원대 호가</td></tr>
+      <tr><td class="key">SSD</td><td>NVMe 1TB (모델 미확인)</td><td class="num">15만~23만</td><td>번개장터 1TB 16만~31만, 모델 따라 차이 큼</td></tr>
+      <tr><td class="key">메인보드</td><td>ASRock A520M-HDV</td><td class="num">4만~5만</td><td>다나와 중고 45,120원</td></tr>
+      <tr><td class="key">파워</td><td>에너지옵티머스 EXCEL II 700W</td><td class="num">2.5만~3.5만</td><td>번개장터 2.4만~3.8만</td></tr>
+      <tr><td class="key">케이스·쿨러</td><td>기록 없음</td><td class="num">1만~3만</td><td>추정</td></tr>
+      <tr><td class="key">합계</td><td></td><td class="num">약 95만~130만</td><td></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="sec" id="s-check" data-nav="확인">
+  <div class="sec-head"><div><p class="kicker">확인 필요</p><h2>가격을 정하기 전에 볼 것</h2></div><span class="sec-no">03</span></div>
+  <div class="note warn"><p class="label">미확인</p><p>표의 금액은 판매 희망가(호가)입니다. 실제 판매 완료 가격은 이보다 5~10% 낮은 경우가 많습니다. 통째로 팔 때는 부품을 따로 팔 때보다 보통 조금 낮게 받습니다.</p></div>
+  <ul class="checks">
+    <li class="ask">SSD 제조사·모델 확인<small>삼성·하이닉스 정품이면 위쪽 가격, 무명 브랜드면 아래쪽</small></li>
+    <li class="ask">케이스·CPU 쿨러 종류 확인<small>기록에 없음, 기본 쿨러면 값어치 거의 없음</small></li>
+    <li>그래픽카드 측면 GALAX 각인 사진 보여 주기<small>소프트웨어로는 제조사가 NVIDIA로만 나옴</small></li>
+    <li>SSD 개인 자료 지우기(윈도우 초기화) 후 넘기기</li>
+  </ul>
+</section>
+
+<section class="sec" id="s-src" data-nav="출처">
+  <div class="sec-head"><div><p class="kicker">출처</p><h2>근거</h2></div></div>
+  <ol class="sources">
+    <li><a href="https://web.joongna.com/search/3080">중고나라 · 3080 검색</a> · <a href="https://web.joongna.com/product/87670495">갤럭시 3080 SG 판매완료 55만</a> · <a href="https://m.bunjang.co.kr/search/products?q=3080+sg">번개장터 · 3080 sg</a></li>
+    <li><a href="https://web.joongna.com/search/amd%205700x">중고나라 · 5700X</a> · <a href="https://www.daangn.com/kr/buy-sell/%EB%9D%BC%EC%9D%B4%EC%A0%A0-5700x-ki5r9nz3dvuy/">당근 · 5700X</a> · <a href="https://www.gmarket.co.kr/n/search?keyword=5700x&amp;s=1">G마켓 · 5700X</a></li>
+    <li><a href="https://web.joongna.com/search/ddr4-3200%2016GB">중고나라 · DDR4-3200 16GB</a> · <a href="https://m.bunjang.co.kr/keywords/ddr4%2016">번개장터 · DDR4 16</a></li>
+    <li><a href="https://m.bunjang.co.kr/keywords/NVMe1TB">번개장터 · NVMe 1TB</a> · <a href="https://plan.danawa.com/info/?nPlanSeq=12610">다나와 · SSD 가격 상승</a></li>
+    <li><a href="https://search.danawa.com/dsearch.php?query=A520M-HDV+%EB%94%94%EC%95%A4%EB%94%94">다나와 · A520M-HDV</a> · <a href="https://m.bunjang.co.kr/keywords/700W">번개장터 · 700W</a></li>
+    <li>부품 스펙: 메모리 project_sff_pc_build (2026-08-18 확인)</li>
+  </ol>
+</section>
+</main>
+<footer class="foot"><span>2026-12-17_1044_본체-부품을-합치면-중고-시세는-약-95만-130만-원입니다.html</span><span>2026-12-17 10:44 · HTML-REPORT</span></footer>
+</div>
+</body>
+</html>
