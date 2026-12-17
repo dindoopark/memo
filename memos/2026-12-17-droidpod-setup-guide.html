@@ -63,9 +63,7 @@ code{font-family:var(--mono);font-size:.86em;padding:.1em .38em;border-radius:6p
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--text-3)}
 .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--droid);box-shadow:0 0 12px var(--droid)}
 .top-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
-.by{display:inline-flex;align-items:center;min-height:28px;padding:0 11px;border-radius:999px;border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--text-2);font-size:13px;font-weight:600;text-decoration:none;transition:color .2s,background .2s,transform .1s ease-out}
-.by:hover{color:var(--text);background:rgba(255,255,255,.09)}
-.by:active{transform:scale(.96)}
+.by{display:inline-flex;align-items:center;min-height:28px;padding:0 11px;border-radius:999px;border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--text-2);font-size:13px;font-weight:600}
 h1{margin:14px 0 0;font-size:clamp(31px,4.6vw,50px);line-height:1.16;letter-spacing:-.03em;font-weight:750}
 h1 .hl{background:linear-gradient(100deg,var(--pickle),var(--codex) 55%,var(--claude));-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{margin:18px 0 0;max-width:34em;font-size:18px;color:var(--text-2)}
@@ -291,7 +289,7 @@ h1 .hl{background:linear-gradient(100deg,var(--pickle),var(--codex) 55%,var(--cl
 
   <header class="hero">
     <div>
-      <div class="top-line rv"><span class="eyebrow">GUIDE · DroidPod v0.8.1 기준</span><a class="by" href="https://github.com/dindoopark" target="_blank" rel="noopener">made by dindoopark</a></div>
+      <div class="top-line rv"><span class="eyebrow">GUIDE · DroidPod v0.8.1 기준</span><span class="by">made by dindoopark</span></div>
       <h1 class="rv"><span class="hl">남는 안드로이드 폰</span>에 DroidPod를 깔고 AI 앱에 붙이는 순서</h1>
       <p class="lead rv">DroidPod는 폰 안에서 도는 MCP 서버입니다. 폰에 앱을 깔고, Tailscale로 주소를 받고, 그 주소를 피클·Claude Code·Codex에 넣은 뒤 폰에 뜬 6자리 숫자로 승인하면 연결됩니다.</p>
       <div class="cta rv">
